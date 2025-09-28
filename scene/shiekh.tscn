@@ -1,0 +1,69 @@
+[gd_scene load_steps=6 format=3 uid="uid://bl3b8al7dk62p"]
+
+[ext_resource type="Texture2D" uid="uid://djpm7yedqam4c" path="res://Dafile/٢٠٢٤٠٦٠٢_١٥٣٠٣٠.jpg" id="1_yim1k"]
+[ext_resource type="FontFile" uid="uid://br1t2dyuhk3ec" path="res://fonts/PixelOperator8-Bold.ttf" id="2_b6ayf"]
+[ext_resource type="Script" uid="uid://b6njmcm1jwr1i" path="res://scriptd/button.gd" id="3_ge6sw"]
+[ext_resource type="Script" uid="uid://ctqs7g5vmbnnv" path="res://scriptd/button_2.gd" id="5_cby8v"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_a22xe"]
+font = ExtResource("2_b6ayf")
+font_size = 72
+font_color = Color(1, 0, 0, 1)
+outline_size = 8
+outline_color = Color(0, 0, 0, 0.956863)
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(3, 3)
+
+[node name="Died" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(1.2, 1.2)
+
+[node name="Button" type="Button" parent="Camera2D"]
+offset_left = -383.0
+offset_top = 166.0
+offset_right = -107.0
+offset_bottom = 236.0
+theme_override_font_sizes/font_size = 40
+text = "restart"
+script = ExtResource("3_ge6sw")
+
+[node name="Button3" type="Button" parent="Camera2D"]
+texture_filter = 1
+offset_left = 100.0
+offset_top = 175.0
+offset_right = 244.0
+offset_bottom = 206.0
+scale = Vector2(2.52, 1.92)
+theme_override_fonts/font = ExtResource("2_b6ayf")
+theme_override_font_sizes/font_size = 16
+text = "main menu"
+script = ExtResource("5_cby8v")
+
+[node name="Label" type="Label" parent="Camera2D"]
+offset_left = -310.0
+offset_top = -257.0
+offset_right = 313.0
+offset_bottom = 237.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.831112, 2.98411e-06, 1.05888e-06, 1)
+text = "معلم الكل"
+label_settings = SubResource("LabelSettings_a22xe")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="٢٠٢٤٠٦٠٢١٥٣٠٣٠" type="Sprite2D" parent="Camera2D"]
+z_index = -1
+position = Vector2(-25, 22)
+scale = Vector2(0.42, 0.42)
+texture = ExtResource("1_yim1k")
+
+[connection signal="pressed" from="Camera2D/Button" to="Camera2D/Button" method="_on_pressed"]
+[connection signal="pressed" from="Camera2D/Button3" to="Camera2D/Button3" method="_on_pressed"]

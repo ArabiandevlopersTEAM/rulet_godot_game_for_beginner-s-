@@ -1,0 +1,250 @@
+[gd_scene load_steps=16 format=3 uid="uid://ctdesay04phde"]
+
+[ext_resource type="FontFile" uid="uid://br1t2dyuhk3ec" path="res://fonts/PixelOperator8-Bold.ttf" id="1_qjd1p"]
+[ext_resource type="PackedScene" uid="uid://dnc747kl1bbve" path="res://scene/back.tscn" id="2_00pky"]
+[ext_resource type="Script" uid="uid://cuo7evsvs6tru" path="res://scriptd/shooter.gd" id="3_fxogc"]
+[ext_resource type="PackedScene" uid="uid://s1rkomhljj4y" path="res://3d/dagun.fbx" id="4_uogi5"]
+[ext_resource type="PackedScene" uid="uid://clfcgfssgivq1" path="res://3d/untitled.fbx" id="5_4lnqq"]
+[ext_resource type="PackedScene" uid="uid://ilf2kteq8jyo" path="res://3d/dahouse.fbx" id="6_i5qp0"]
+[ext_resource type="PackedScene" uid="uid://5pgd2q3p0qee" path="res://3d/firstmodel.fbx" id="7_iuh1q"]
+[ext_resource type="PackedScene" uid="uid://d1ra8ajsqp8nh" path="res://3d/secondmodel.fbx" id="8_a307f"]
+[ext_resource type="AudioStream" uid="uid://cgqi3spavri15" path="res://souind/empty-gun-shot-6209.mp3" id="9_pkkyc"]
+
+[sub_resource type="Animation" id="Animation_euqaf"]
+resource_name = "HOLD"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0.05, -0.1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 1.5708), Vector3(3.92699, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../Camera3D:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 3.14159, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../Camera3D:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0.1, 0.4), Vector3(0, 0.1, -0.2)]
+}
+
+[sub_resource type="Animation" id="Animation_wy0tk"]
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0.0252085, 0.211744), Vector3(0, 0.05, 0.4)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.00141658, 0.00108638, 1.5742), Vector3(3.92699, 3.14159, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../Camera3D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0.1, 0.5)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../Camera3D:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_1eqv7"]
+resource_name = "player1"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0.0144167, 0.179266), Vector3(0, 0.05, 0.4)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 1.5708), Vector3(3.92699, 3.14159, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../Camera3D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0.1, -0.2), Vector3(0, 0.1, 0.5)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../Camera3D:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 3.14159, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y6crb"]
+_data = {
+&"HOLD": SubResource("Animation_euqaf"),
+&"RESET": SubResource("Animation_wy0tk"),
+&"player1": SubResource("Animation_1eqv7")
+}
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jnl3d"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(0, 0, 0, 1)
+emission_energy_multiplier = 1000.0
+disable_receive_shadows = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_qbaa1"]
+material = SubResource("StandardMaterial3D_jnl3d")
+
+[node name="Node3D" type="Node3D"]
+
+[node name="level" type="Node3D" parent="."]
+
+[node name="Camera3D" type="Camera3D" parent="level"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0.5)
+
+[node name="Label3D" type="Label3D" parent="level/Camera3D"]
+transform = Transform3D(0.355271, 0, 0, 0, 0.566611, 0, 0, 0, 1, 0.385082, 0.429083, -0.659967)
+transparency = 0.41
+texture_filter = 0
+modulate = Color(1, 0, 0, 1)
+text = "have your shot :6"
+font = ExtResource("1_qjd1p")
+font_size = 16
+outline_size = 4
+justification_flags = 128
+
+[node name="Control" parent="level/Camera3D" instance=ExtResource("2_00pky")]
+
+[node name="Node" type="Node" parent="level" node_paths=PackedStringArray("lb")]
+script = ExtResource("3_fxogc")
+lb = NodePath("../Camera3D/Label3D")
+
+[node name="Timer" type="Timer" parent="level"]
+one_shot = true
+
+[node name="dagun" parent="level" instance=ExtResource("4_uogi5")]
+transform = Transform3D(-1.7010812e-05, -0.00499997, 5.431891e-06, 0.00499997, -1.7018492e-05, -7.082895e-06, 7.1013474e-06, 5.4077614e-06, 0.00499999, 0, 0.0252085, 0.211744)
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="level/dagun"]
+libraries = {
+&"": SubResource("AnimationLibrary_y6crb")
+}
+autoplay = "RESET"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="level/dagun"]
+transform = Transform3D(0.999999, 0, 0, 0, 0.999999, 0, 0, 1.78814e-07, 1, -0.0215706, 1.1701, 5.82685)
+mesh = SubResource("BoxMesh_qbaa1")
+
+[node name="untitled" parent="level" instance=ExtResource("5_4lnqq")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -0.225676, -0.0940936, 0.14135)
+
+[node name="dahouse" parent="level" instance=ExtResource("6_i5qp0")]
+transform = Transform3D(0.161779, 0, 0, 0, 0.226985, 0, 0, 0, 0.177713, -0.0536194, -0.354998, 0.591363)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="level"]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 1.3676089, 0.13333964)
+light_color = Color(0.99884146, 0.9999998, 0.9029808, 1)
+light_energy = 1.5
+light_volumetric_fog_energy = 10.0
+light_bake_mode = 1
+distance_fade_enabled = true
+spot_range = 1.848006
+spot_angle = 30.590336
+
+[node name="firstmodel" parent="." instance=ExtResource("7_iuh1q")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.00809729, -0.156684, 0.694452)
+
+[node name="secondmodel" parent="." instance=ExtResource("8_a307f")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0.00172484, -0.138676, -0.381713)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("9_pkkyc")
+
+[connection signal="timeout" from="level/Timer" to="level/Node" method="meawo"]
+[connection signal="animation_finished" from="level/dagun/AnimationPlayer2" to="level/Node" method="_on_animation_player_animation_finished"]

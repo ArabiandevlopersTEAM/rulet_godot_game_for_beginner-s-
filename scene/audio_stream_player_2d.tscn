@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cnydb766uvwca"]
+
+[ext_resource type="AudioStream" uid="uid://c8k800d4wxw3u" path="res://souind/new_song.wav" id="1_cwlhp"]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_cwlhp")
+autoplay = true

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dnc747kl1bbve"]
+
+[ext_resource type="AudioStream" uid="uid://cg16ywhsi12di" path="res://souind/Scary Sound Effect Royalty Free(MP3_320K).mp3" id="2_kt63l"]
+[ext_resource type="AudioStream" uid="uid://dcidd84nmw6uh" path="res://souind/Water dripping_ underground_ sewer or cave sound effect free for use(MP3_320K).mp3" id="3_lponm"]
+
+[node name="Control" type="Node2D"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_kt63l")
+autoplay = true
+bus = &"New Bus"
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_lponm")
+autoplay = true
+bus = &"New Bus"

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b2yk68mw62t2y"]
+
+[ext_resource type="PackedScene" uid="uid://s1rkomhljj4y" path="res://3d/dagun.fbx" id="1_vgnx8"]
+
+[node name="dagun" instance=ExtResource("1_vgnx8")]
+
+[node name="Cube" parent="." index="0"]
+mesh = null

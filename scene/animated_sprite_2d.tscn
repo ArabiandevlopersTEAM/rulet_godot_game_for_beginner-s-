@@ -1,0 +1,48 @@
+[gd_scene load_steps=7 format=3 uid="uid://csb58ahedybg8"]
+
+[ext_resource type="Texture2D" uid="uid://bhya0qesbmpcf" path="res://Dafile/bloodspread.png" id="1_8l2ql"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3hm7"]
+atlas = ExtResource("1_8l2ql")
+region = Rect2(0, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w2s63"]
+atlas = ExtResource("1_8l2ql")
+region = Rect2(1024, 0, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eo6m3"]
+atlas = ExtResource("1_8l2ql")
+region = Rect2(0, 1024, 1024, 1024)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g26n3"]
+atlas = ExtResource("1_8l2ql")
+region = Rect2(1024, 1024, 1024, 1024)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j1kym"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i3hm7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w2s63")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eo6m3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g26n3")
+}],
+"loop": false,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D"]
+modulate = Color(0.349065, 0.349065, 0.349065, 1)
+z_index = -1
+scale = Vector2(1.12, 0.64)
+sprite_frames = SubResource("SpriteFrames_j1kym")
+autoplay = "default"
+frame = 3
+frame_progress = 1.0

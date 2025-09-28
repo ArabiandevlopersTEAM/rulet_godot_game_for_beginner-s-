@@ -1,0 +1,122 @@
+[gd_scene load_steps=10 format=3 uid="uid://c502jrpbkqlp8"]
+
+[ext_resource type="FontFile" uid="uid://br1t2dyuhk3ec" path="res://fonts/PixelOperator8-Bold.ttf" id="1_0bl0a"]
+[ext_resource type="Texture2D" uid="uid://h21o0ql6o2de" path="res://Dafile/New Piskel (2).png" id="1_yd21h"]
+[ext_resource type="Script" uid="uid://b6njmcm1jwr1i" path="res://scriptd/button.gd" id="2_ofi4h"]
+[ext_resource type="Texture2D" uid="uid://fcmuflkl7wqp" path="res://Dafile/New Piskel (3).png" id="4_okf2m"]
+[ext_resource type="Script" uid="uid://8wsj37qpnufx" path="res://scriptd/2.gd" id="5_8qdpq"]
+[ext_resource type="FontFile" uid="uid://bryk433anlj2q" path="res://fonts/PixelOperator8.ttf" id="8_a0071"]
+[ext_resource type="Texture2D" uid="uid://dtpggfnllaydg" path="res://Dafile/untitled.png" id="8_n4vvq"]
+[ext_resource type="Script" uid="uid://dpqycmwt0wjvg" path="res://scriptd/languge.gd" id="9_o4x6h"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_pfd6v"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Button" type="Button" parent="Camera2D"]
+texture_filter = 1
+offset_left = -530.0
+offset_top = -41.0
+offset_right = -198.0
+offset_bottom = 95.0
+scale = Vector2(0.73842, 0.910648)
+theme_override_fonts/font = ExtResource("1_0bl0a")
+text = "Try not to die"
+icon = ExtResource("1_yd21h")
+script = ExtResource("2_ofi4h")
+
+[node name="Button2" type="Button" parent="Camera2D"]
+texture_filter = 1
+offset_left = -510.0
+offset_top = 136.0
+offset_right = 2286.0
+offset_bottom = 1168.0
+scale = Vector2(0.0569471, 0.0664655)
+theme_override_fonts/font = ExtResource("1_0bl0a")
+theme_override_font_sizes/font_size = 160
+text = "Are you sure
+chicken"
+icon = ExtResource("4_okf2m")
+script = ExtResource("5_8qdpq")
+
+[node name="Logo" type="Sprite2D" parent="Camera2D"]
+texture_filter = 1
+position = Vector2(512, 256)
+
+[node name="Back(1)" type="Sprite2D" parent="Camera2D"]
+z_index = -1
+texture_filter = 1
+position = Vector2(-4.00001, 3)
+scale = Vector2(0.7171982, 0.84000146)
+texture = ExtResource("8_n4vvq")
+
+[node name="Label" type="Label" parent="Camera2D"]
+texture_filter = 1
+texture_repeat = 1
+offset_left = -479.0
+offset_top = 229.0
+offset_right = -165.0
+offset_bottom = 252.0
+scale = Vector2(1.03436, 3.33513)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.433508, 0.606508, 0.457516, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("8_a0071")
+theme_override_font_sizes/font_size = 16
+text = "Made by E.yousef alkilani"
+
+[node name="Label2" type="Label" parent="Camera2D"]
+texture_filter = 1
+offset_left = 8.0
+offset_top = -277.0
+offset_right = 146.0
+offset_bottom = -254.0
+scale = Vector2(3.99148, 4.52735)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_shadow_color = Color(1, 0.16, 0.174, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("8_a0071")
+theme_override_font_sizes/font_size = 8
+text = "Free palestine فلسطين حرة"
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Camera2D/Label2"]
+z_index = -1
+position = Vector2(64.2224, 7.06816)
+rotation = -3.14159
+scale = Vector2(156.743, 11.7883)
+mesh = SubResource("BoxMesh_pfd6v")
+
+[node name="Button3" type="Button" parent="Camera2D"]
+texture_filter = 1
+offset_left = 317.0
+offset_top = 224.0
+offset_right = 417.0
+offset_bottom = 255.0
+scale = Vector2(1.12, 2.12)
+theme_override_fonts/font = ExtResource("1_0bl0a")
+button_mask = 3
+text = "العربيه"
+script = ExtResource("9_o4x6h")
+
+[node name="Button4" type="Button" parent="Camera2D"]
+texture_filter = 1
+offset_left = 174.0
+offset_top = 233.0
+offset_right = 286.0
+offset_bottom = 257.0
+scale = Vector2(1.12, 2.12)
+theme_override_fonts/font = ExtResource("1_0bl0a")
+text = "english"
+
+[connection signal="pressed" from="Camera2D/Button" to="Camera2D/Button" method="_on_pressed"]
+[connection signal="pressed" from="Camera2D/Button2" to="Camera2D/Button2" method="_on_pressed"]
+[connection signal="pressed" from="Camera2D/Button3" to="Camera2D/Button3" method="_on_pressed"]
+[connection signal="pressed" from="Camera2D/Button4" to="Camera2D/Button3" method="_on_button_4_pressed"]

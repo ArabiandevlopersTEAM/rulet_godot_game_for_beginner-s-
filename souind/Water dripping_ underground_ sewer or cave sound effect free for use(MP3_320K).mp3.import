@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dcidd84nmw6uh"
+path="res://.godot/imported/Water dripping_ underground_ sewer or cave sound effect free for use(MP3_320K).mp3-2e70ace7c871dd9d173ba44ba47665d5.mp3str"
+
+[deps]
+
+source_file="res://souind/Water dripping_ underground_ sewer or cave sound effect free for use(MP3_320K).mp3"
+dest_files=["res://.godot/imported/Water dripping_ underground_ sewer or cave sound effect free for use(MP3_320K).mp3-2e70ace7c871dd9d173ba44ba47665d5.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4
